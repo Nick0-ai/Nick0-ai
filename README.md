@@ -4,10 +4,10 @@
 
 **Systems engineer & AI researcher — Paris, France**
 
-Co-founder of [**20n**](https://20n.ai) — building the universal brain for physical bodies.
+Co-founder of [**20n**](https://20n.dev) — building the universal brain for physical bodies.
 
-[![20n.ai](https://img.shields.io/badge/20n.ai-000000?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PC9zdmc+&logoColor=white)](https://20n.ai)
-[![Email](https://img.shields.io/badge/contact@20n.ai-000000?style=flat&logo=gmail&logoColor=white)](mailto:contact@20n.ai)
+[![20n.dev](https://img.shields.io/badge/20n.dev-000000?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PC9zdmc+&logoColor=white)](https://20n.dev)
+[![Email](https://img.shields.io/badge/contact@20n.dev-000000?style=flat&logo=gmail&logoColor=white)](mailto:contact@20n.dev)
 
 </div>
 
@@ -61,5 +61,5 @@ Tools         Git · Neovim · Unix
 ---
 
 <div align="center">
-<sub>Paris, France · <a href="https://20n.ai">20n.ai</a> · <a href="mailto:contact@20n.ai">contact@20n.ai</a></sub>
+<sub>Paris, France · <a href="https://20n.dev">20n.dev</a> · <a href="mailto:contact@20n.dev">contact@20n.dev</a></sub>
 </div>
